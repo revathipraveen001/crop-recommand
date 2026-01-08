@@ -1,0 +1,8 @@
+
+{
+  "name": "Smart Crop Recommendation",
+  "description": "An AI-powered agricultural advisory tool that recommends the best crops to plant based on real-time environmental data like temperature, rainfall, and season using the Gemini API.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
